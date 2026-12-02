@@ -85,7 +85,7 @@ The home page is composed of the following sections:
 
 Explore the deployed website:
 
-### 👉 [https://clario-v1.netlify.app/](https://clario-v1.netlify.app/)
+### 👉 [Link](https://clario-v1.netlify.app/)
 
 The deployed site is a preview of the landing page and the Clario product concept. The actual SaaS workspace is not available yet.
 
