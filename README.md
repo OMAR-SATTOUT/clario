@@ -7,6 +7,7 @@
 A modern, bilingual SaaS landing page concept for a design feedback and approval workspace — built to bring client comments, design reviews, revisions, and approvals into one clear experience.
 
 [🌐 Live Demo](https://clario-v1.netlify.app/) · [🧭 Explore the Project](#-project-overview)
+
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)
