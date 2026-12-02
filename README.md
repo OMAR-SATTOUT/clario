@@ -18,10 +18,6 @@ A modern, bilingual SaaS landing page concept for a design feedback and approval
 
 ---
 
-## 📌 Project Note
-
-> 📌 **Note:** This project is not intended to be a complete or production-ready product. It is a practical demonstration of my understanding and application of the concepts and technologies used, and it can be further improved and extended.
-
 ## 💡 Project Overview
 
 **Clario** is an educational SaaS concept and product-preview website designed around a workspace for freelance designers and small design teams. The concept focuses on simplifying the design review process by presenting a unified place for sharing designs, collecting client feedback, following revisions, and tracking approvals.
