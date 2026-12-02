@@ -79,7 +79,9 @@ The home page is composed of the following sections:
 - 🔤 **Noto Sans Arabic** and **Roboto Mono** — typography.
 - 🧹 **Oxlint** — code linting.
 
+### 🎨 Design Tools
 
+- 🎨 **Figma** — Used to design Clario's visual interface, including page layouts, UI elements, color palette, and overall visual styling before implementation.
 
 ## 🌐 Live Demo
 
